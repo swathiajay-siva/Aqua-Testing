@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generator": "Aqua",
+  "generatorVersion": "1.5.0",
+  "brandingTemplateVersion": 1,
+  "repository": "swathiajay-siva/Aqua-Testing",
+  "account": "swathiajay-siva",
+  "uniqueProblems": 0,
+  "difficulty": {
+    "easy": 0,
+    "hard": 0,
+    "medium": 0,
+    "unknown": 0
+  },
+  "languages": {},
+  "platforms": {}
+}
