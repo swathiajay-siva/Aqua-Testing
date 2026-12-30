@@ -5,13 +5,17 @@
   "brandingTemplateVersion": 1,
   "repository": "swathiajay-siva/Aqua-Testing",
   "account": "swathiajay-siva",
-  "uniqueProblems": 0,
+  "uniqueProblems": 1,
   "difficulty": {
     "easy": 0,
     "hard": 0,
-    "medium": 0,
+    "medium": 1,
     "unknown": 0
   },
-  "languages": {},
-  "platforms": {}
+  "languages": {
+    "Python": 1
+  },
+  "platforms": {
+    "leetcode": 1
+  }
 }
